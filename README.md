@@ -14,7 +14,7 @@ A small **Node.js / Express + PostgreSQL** app for managing student records, wit
 | Method | Path | Purpose |
 | --- | --- | --- |
 | GET | `/api/students` | List all students |
-| GET | `/api/student/:uid` | Get one student by UID |
+| GET | `/api/student/:uid` | Get one student by UID (returns `uid`, `name`, `semester`, `branch`, `status`) |
 | POST | `/api/student` | Create a student |
 | PUT | `/api/student/:uid` | Update a student |
 | DELETE | `/api/student/:uid` | Delete a student |

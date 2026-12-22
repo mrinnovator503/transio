@@ -13,7 +13,7 @@ router.get('/student/:uid', async (req, res) => {
     if (student) {
       res.json({
         uid: student.uid,
-        name: student.name,
+        name: `${student.first_name} ${student.last_name}`,
         semester: student.semester,
         branch: student.branch,
         status: student.status
